@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+# Exemplo que puxa dados da api da caixa no endereço https://servicebus2.caixa.gov.br
 import sys,json,datetime,requests
 from pathlib import Path
 if len(sys.argv)!=2 or not sys.argv[1].isdigit() or int(sys.argv[1])<1: raise SystemExit('Uso: python coletar_caixa.py NUMERO')

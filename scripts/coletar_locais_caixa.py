@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Coleta auditavel de locais da Mega-Sena. Nao altera index_resultados.json.
+"""
+Resultados da mega-sena
+Coleta auditavel de locais da Mega-Sena. Nao altera index_resultados.json.
 Uso: python coletar_locais_caixa.py --pasta . --inicio 1 --fim 3099
 Requer: pip install requests
 """

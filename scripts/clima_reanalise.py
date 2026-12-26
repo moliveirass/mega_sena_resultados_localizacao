@@ -1,4 +1,5 @@
-# Exemplo: coordenadas DEVEM ser verificadas e fornecidas pelo pesquisador.
+#!/usr/bin/env python3
+# Exemplo: Exemplo de locais para rastrear clima, as coordenadas DEVEM ser verificadas e fornecidas pelo pesquisador.
 import sys,json,requests
 from datetime import datetime
 if len(sys.argv)!=5:raise SystemExit('Uso: python clima_reanalise.py LAT LON AAAA-MM-DD FONTE_COORDENADAS')
