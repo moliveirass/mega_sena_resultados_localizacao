@@ -15,13 +15,18 @@
                 "url": "https://www.lotoai.com.br/megasena/1",
                 "tipo": "secundaria",
                 "consultadoEm": null
-            }
+            },
+			{
+				"url": "https://www.mazusoft.com.br/mega/resultado.php?concurso=1",
+                "tipo": "secundaria",
+				"consultadoEm": null
+			}
         ],
         "Clima": [
 			{
 				"url":"https://pt.weatherspark.com/premium/dashboard/30238/Bras%C3%ADlia-Distrito-Federal-Brasil#mode=page",
 				"imagens":[
-					"/imagens/clima/clima-w-202612281004.png"
+					"/imagens/clima/clima-w-20261228100400.png"
 				]
 			},
 			{
