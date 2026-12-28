@@ -1,10 +1,11 @@
 {
   "metadados": {
+	"aviso": "Concursos sem dados permanecem nulos",
     "nome": "Base historica da Mega-Sena e meteorologia",
     "versao_schema": "1.0.0",
     "tipo": "base_parcial_em_validacao",
     "total_entradas_previstas": 3099,
-    "principio": "Preservar os dados informados, registrar suas fontes e nao preencher lacunas com valores inventados.",
-    "ultima_atualizacao": "2026-12-26"
+    "principio": "Preservar os dados informados, registrar suas fontes e nao preencher lacunas com valores inventados nem para datas, dezenas, locais ou clima.",
+    "ultima_atualizacao": "2026-12-28"
   }
 }
